@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.pabloearangom.poker",
+  "name": "Texas Hold'em vs Bots",
+  "version": "1.0.0",
+  "author": "PabloEArangoM",
+  "license": "MIT",
+  "description": "Texas Hold'em against 3 bots with their own personalities. Lightweight, offline, in 5 languages.",
+  "kinds": [
+    "panel",
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "panel": "Panel.qml",
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Texas Hold'em vs Bots",
+    "description": "Opens a poker table against 3 bots",
+    "category": "Games",
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {
+      "language": "en"
+    },
+    "schema": [
+      {
+        "key": "language",
+        "type": "string",
+        "label": "Language (en, es, pt, fr, de)"
+      }
+    ]
+  }
+}
